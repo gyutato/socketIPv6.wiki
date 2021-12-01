@@ -1,8 +1,10 @@
-# IPv6 and IPv4 socket programming
+## SKKU SWE3022 - 2021 fall semester, Term Project
+IPv6 and IPv4 socket programming in C
+* IPv4 client
+* Concurrent IPv6 server
 
-**SKKU SWE3022 - 2021 fall semester, Term Project**
 
-**💡major issues: <br/>**
+## Major Issues
 ### 1. IPv4 client socket in C
 
 * Basic socket programming 101
