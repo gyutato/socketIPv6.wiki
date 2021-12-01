@@ -21,7 +21,7 @@ This wiki introduces the related `socket programming` and `network` knowledges a
 * Connecting the additional server while preserving the previously connected socket
 <br/><br/>
 
-### 2. IPv6 server socket in C
+### [2. IPv6 server socket in C](https://github.com/gywn-dev/socketIPv6/wiki/2.-IPv6-server-socket-in-C)
 
 * The difference compared to IPv4 socket
 * Tunneling technologies for IPv6
