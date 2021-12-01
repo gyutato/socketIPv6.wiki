@@ -9,6 +9,7 @@ This wiki introduces the related `socket programming` and `network` knowledges a
 * IPv4 client in C
 * Concurrent IPv6 server in C
 * IPv4 client - IPv6 server communication
+* DNS Query for Finding Address of Server (optional)
 <br/>
 
 
