@@ -14,7 +14,7 @@ This wiki introduces the related `socket programming` and `network` knowledges a
 
 
 ## Major Issues
-### [IPv4 client socket in C](https://github.com/gywn-dev/socketIPv6.wiki.git)
+### [1. IPv4 client socket in C](https://github.com/gywn-dev/socketIPv6/wiki/1.-IPv4-client-socket-in-C)
 
 * Basic socket programming 101
 * Considering the feature of TCP stream - no message boundary
