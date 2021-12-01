@@ -2,7 +2,7 @@
 
 **SKKU SWE3022 - 2021 fall semester, Term Project**
 
-## 💡major issues: <br/>
+**💡major issues: <br/>**
 ### 1. IPv4 client socket in C
 
 * Basic socket programming 101
