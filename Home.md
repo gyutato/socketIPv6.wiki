@@ -29,7 +29,7 @@ This wiki introduces the related `socket programming` and `network` knowledges a
   * managing the zombie process
 <br/><br/>
 
-### 3. Concerns for operating the server behind VM or NAT (optional)
+### 3. The server behind VM or NAT (optional)
 
 * IP allocation for VM host OS
 * Port-forwarding for behind-NAT clients
