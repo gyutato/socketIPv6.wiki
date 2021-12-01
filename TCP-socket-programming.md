@@ -1,5 +1,6 @@
-## SKKU SWE3022 - 2021 fall semester, Term Project
-IPv6 and IPv4 socket programming in C
+## 2021 fall semester, Term Project
+SKKU SWE3022, IPv6 and IPv4 socket programming in C<br/><br/>
+💡**Goals:**
 * IPv4 client
 * Concurrent IPv6 server
 
